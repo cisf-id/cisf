@@ -1,0 +1,17 @@
+/*
+Theme Name: CISF Academic (CESGS-Inspired)
+Theme URI: https://www.cisf.or.id/
+Author: Center of Islamic Social Finance
+Author URI: https://www.cisf.or.id/
+Description: Custom institutional WordPress theme for Center of Islamic Social Finance (CISF), modeled after modern academic sustainability research centers (CESGS UNAIR style). Fully portable across Hostinger (hPanel/LiteSpeed), Clouden (cPanel/DirectAdmin/LiteSpeed), and any standard PHP/MySQL WordPress hosting — zero page-builder lock-in, zero hardcoded domain URLs, bilingual ID/EN support, and interactive statistics dashboards.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.8
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: cisf-cesgs
+Tags: academic, education, news, custom-menu, custom-logo, featured-images, translation-ready, responsive-layout
+*/
+
+/* All core styling lives in assets/css/main.css (enqueued via functions.php) */
